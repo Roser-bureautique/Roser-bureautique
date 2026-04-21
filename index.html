@@ -1,0 +1,402 @@
+[21/04/2026 06:55] Alice MBONDJI: <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROSER BUREAUTIQUE | CNI, Passeport, NIU & Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap');
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .brand-accent { color: #e11d48; }
+        .bg-brand { background-color: #e11d48; }
+        
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #fef2f2 0%, #ffffff 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -15px rgba(225, 29, 72, 0.1);
+        }
+
+        .roser-logo-text {
+            font-weight: 900;
+            letter-spacing: -0.05em;
+            background: linear-gradient(to bottom right, #e11d48, #9f1239);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .floating-wa {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <!-- Bouton WhatsApp Flottant -->
+    <a href="https://wa.me/237680022023" class="fixed bottom-8 right-8 z-[100] bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl floating-wa hover:bg-green-600 transition-colors">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white py-2.5 text-[11px] font-bold uppercase tracking-widest">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex gap-6">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-phone text-rose-500"></i> (+237) 680 02 20 23</span>
+                <span class="hidden md:flex items-center gap-2"><i class="fa-solid fa-location-dot text-rose-500"></i> Douala, PK13</span>
+            </div>
+            <div class="hidden sm:block">Ouvert de Lundi à Samedi : 07h30 - 19h00</div>
+        </div>
+    </div>
+
+    <!-- Header / Nav -->
+    <header class="sticky top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-rose-600 rounded-xl flex items-center justify-center text-white text-2xl shadow-lg rotate-3">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-2xl roser-logo-text leading-none">ROSER</span>
+                    <span class="text-[10px] font-black tracking-[0.4em] text-slate-400 uppercase">Bureautique</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#accueil" class="text-sm font-bold text-slate-600 hover:text-rose-600 transition">Accueil</a>
+                <a href="#administratif" class="text-sm font-bold text-slate-600 hover:text-rose-600 transition">CNI & NIU</a>
+                <a href="#fournitures" class="text-sm font-bold text-slate-600 hover:text-rose-600 transition">Fournitures</a>
+[21/04/2026 06:56] Alice MBONDJI: <a href="#contact" class="px-6 py-3 bg-slate-900 text-white rounded-xl text-sm font-bold hover:bg-rose-600 transition-all shadow-lg hover:shadow-rose-100">Contact Rapide</a>
+            </nav>
+
+            <button id="mobile-toggle" class="md:hidden text-2xl">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative py-16 lg:py-28 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="relative z-10">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-rose-50 border border-rose-100 text-rose-600 rounded-lg text-xs font-black uppercase tracking-wider mb-6">
+                    <i class="fa-solid fa-star"></i> Leader à PK13
+                </div>
+                <h1 class="text-5xl md:text-7xl roser-text leading-[1.1] mb-6">
+                    Expertise <br><span class="brand-accent">Administrative</span> & Bureautique
+                </h1>
+                <p class="text-lg text-slate-500 mb-10 max-w-lg leading-relaxed">
+                    Besoin de votre <span class="text-slate-900 font-bold">NIU</span> ou d'un pré-enrôlement <span class="text-slate-900 font-bold">CNI / Passeport</span> ? 
+                    ROSER vous accompagne avec rapidité et confidentialité.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#administratif" class="px-8 py-4 bg-rose-600 text-white rounded-2xl font-bold text-lg hover:bg-rose-700 transition shadow-xl shadow-rose-200 text-center">
+                        Pré-enrôlement Rapide
+                    </a>
+                    <a href="#fournitures" class="px-8 py-4 bg-white text-slate-900 border border-slate-200 rounded-2xl font-bold text-lg hover:border-rose-300 transition text-center">
+                        Nos Produits
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative lg:h-[500px]">
+                <div class="absolute inset-0 bg-rose-200/20 blur-[100px] rounded-full"></div>
+                <div class="relative grid grid-cols-12 gap-4">
+                    <div class="col-span-7 space-y-4">
+                        <div class="rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=1000&auto=format&fit=crop" alt="Stylos de marque" class="w-full h-48 object-cover">
+                        </div>
+                        <div class="bg-rose-600 p-8 rounded-3xl text-white shadow-xl">
+                            <h4 class="text-2xl font-black mb-2 leading-none tracking-tighter">100%</h4>
+                            <p class="text-sm font-medium opacity-80 uppercase tracking-widest">Confidentialité de vos données</p>
+                        </div>
+                    </div>
+                    <div class="col-span-5 pt-12">
+                        <div class="rounded-3xl overflow-hidden shadow-xl mb-4">
+                            <img src="https://images.unsplash.com/photo-1585336139118-b31b74208aee?q=80&w=1000&auto=format&fit=crop" alt="Accessoires de bureau" class="w-full h-64 object-cover">
+                        </div>
+                        <div class="bg-slate-900 p-6 rounded-3xl text-white">
+                            <i class="fa-solid fa-shield-halved text-2xl text-rose-500 mb-3"></i>
+                            <p class="text-xs font-bold leading-tight">Services Agréés & Rapides</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Administratif Focus -->
+    <section id="administratif" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl mb-16">
+                <h2 class="text-rose-600 font-black uppercase tracking-[0.2em] text-xs mb-4">Services Officiels</h2>
+[21/04/2026 06:56] Alice MBONDJI: <h3 class="text-4xl md:text-5xl font-black tracking-tighter mb-6">Vos documents d'identité <br>sans stress avec <span class="roser-logo-text uppercase">ROSER</span></h3>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- CNI Card -->
+                <div class="group bg-slate-50 p-10 rounded-[2.5rem] border border-slate-100 hover:border-rose-200 transition-all">
+                    <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center text-2xl text-rose-600 shadow-sm mb-8 group-hover:bg-rose-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h4 class="text-2xl font-black mb-4">CNI & Passeport</h4>
+                    <p class="text-slate-500 mb-8 font-medium">Assistance complète pour le pré-enrôlement en ligne, prise de rendez-vous et vérification de la conformité de vos pièces.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-3 text-sm font-bold text-slate-700"><i class="fa-solid fa-check text-rose-500"></i> Gain de temps garanti</li>
+                        <li class="flex items-center gap-3 text-sm font-bold text-slate-700"><i class="fa-solid fa-check text-rose-500"></i> Zéro erreur de formulaire</li>
+                    </ul>
+                    <a href="https://wa.me/237680022023" class="inline-flex items-center gap-2 text-rose-600 font-black uppercase tracking-widest text-xs border-b-2 border-rose-200 pb-1 hover:border-rose-600 transition-all">Démarrer maintenant</a>
+                </div>
+
+                <!-- NIU Card -->
+                <div class="group bg-slate-900 p-10 rounded-[2.5rem] text-white relative overflow-hidden">
+                    <div class="absolute -right-10 -top-10 text-[10rem] opacity-5">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-2xl text-rose-500 mb-8">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <h4 class="text-2xl font-black mb-4">Numéro NIU</h4>
+                    <p class="text-slate-400 mb-8 font-medium">Création de votre Identifiant Unique sur le portail de la DGI. Livraison immédiate de votre attestation d'immatriculation.</p>
+                    <div class="p-6 bg-white/5 rounded-2xl border border-white/10">
+                        <p class="text-xs font-bold text-rose-400 uppercase tracking-widest mb-2">Documents Requis</p>
+                        <p class="text-sm font-medium italic">Juste votre CNI valide ou un acte de naissance pour les mineurs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Bureautique -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-black tracking-tighter">Travaux de Bureautique</h3>
+                <p class="text-slate-500 mt-2 font-medium">La qualité ROSER appliquée à tous vos documents.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-8 rounded-3xl card-hover border border-slate-100 flex items-center gap-6">
+                    <div class="w-12 h-12 bg-rose-100 text-rose-600 rounded-xl flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-print"></i></div>
+                    <div>
+                        <h5 class="font-black text-lg">Impressions HD</h5>
+                        <p class="text-sm text-slate-500 font-medium">Noir & Couleur laser</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl card-hover border border-slate-100 flex items-center gap-6">
+[21/04/2026 06:56] Alice MBONDJI: <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-keyboard"></i></div>
+                    <div>
+                        <h5 class="font-black text-lg">Saisie & Mise en page</h5>
+                        <p class="text-sm text-slate-500 font-medium">Mémoires, CV, Rapports</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl card-hover border border-slate-100 flex items-center gap-6">
+                    <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center text-xl shrink-0"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div>
+                        <h5 class="font-black text-lg">Numérisation</h5>
+                        <p class="text-sm text-slate-500 font-medium">Scan haute résolution</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fournitures Section -->
+    <section id="fournitures" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <h2 class="text-rose-600 font-black uppercase tracking-[0.2em] text-xs mb-4">La Boutique</h2>
+                    <h3 class="text-4xl font-black tracking-tighter">Fournitures Scolaires & Bureau</h3>
+                </div>
+                <p class="text-slate-500 font-bold text-sm border-l-2 border-rose-600 pl-4">Matériel premium sélectionné par nos experts.</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card -->
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-[2.5rem] mb-4 overflow-hidden shadow-sm relative">
+                        <img src="https://images.unsplash.com/photo-1518131394553-c3fd03ae81bc?q=80&w=1000&auto=format&fit=crop" alt="Cahiers" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-rose-600/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <h5 class="font-black text-slate-900">Papeterie Fine</h5>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Cahiers & Ramettes</p>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-[2.5rem] mb-4 overflow-hidden shadow-sm relative">
+                        <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?q=80&w=1000&auto=format&fit=crop" alt="Calculatrices" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h5 class="font-black text-slate-900">Scientifique</h5>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Calculatrices & Kits</p>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-[2.5rem] mb-4 overflow-hidden shadow-sm relative">
+                        <img src="https://images.unsplash.com/photo-1586075010633-244519635c1a?q=80&w=1000&auto=format&fit=crop" alt="Feutres et Peinture" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h5 class="font-black text-slate-900">Beaux-Arts</h5>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Peinture & Dessin</p>
+                </div>
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-[2.5rem] mb-4 overflow-hidden shadow-sm relative">
+                        <img src="https://images.unsplash.
+[21/04/2026 06:56] Alice MBONDJI: com/photo-1531346878377-a5be20888e57?q=80&w=1000&auto=format&fit=crop" alt="Accessoires divers" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h5 class="font-black text-slate-900">Rangement</h5>
+                    <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Classeurs & Pochettes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pourquoi ROSER ? -->
+    <section class="py-24 bg-rose-600 text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-[100px] -mr-32 -mt-32"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-3xl md:text-4xl font-black mb-16 tracking-tighter">Pourquoi choisir ROSER ?</h3>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <div class="text-4xl mb-4"><i class="fa-solid fa-bolt"></i></div>
+                    <h5 class="text-xl font-bold mb-2">Rapidité Extrême</h5>
+                    <p class="opacity-80 text-sm font-medium">95% de nos services sont traités en moins de 15 minutes.</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-4"><i class="fa-solid fa-lock"></i></div>
+                    <h5 class="text-xl font-bold mb-2">Sécurité Totale</h5>
+                    <p class="opacity-80 text-sm font-medium">Vos documents personnels sont protégés et supprimés après traitement.</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-4"><i class="fa-solid fa-heart"></i></div>
+                    <h5 class="text-xl font-bold mb-2">Accompagnement</h5>
+                    <p class="opacity-80 text-sm font-medium">Nous ne faisons pas que saisir, nous vous conseillons sur vos démarches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="bg-slate-900 rounded-[3rem] p-8 md:p-16 flex flex-col lg:flex-row gap-16 shadow-2xl overflow-hidden relative">
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-rose-600/10 rounded-full blur-[80px] -ml-32 -mb-32"></div>
+                
+                <div class="lg:w-1/2 text-white relative z-10">
+                    <h3 class="text-5xl font-black mb-8 leading-none tracking-tighter">Besoin d'aide <br><span class="text-rose-500">immédiate</span> ?</h3>
+                    <p class="text-slate-400 mb-12 text-lg font-medium">Passez nous voir à PK13 ou contactez-nous via nos canaux directs. Notre équipe est à votre écoute.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center text-rose-500"><i class="fa-solid fa-phone"></i></div>
+                            <span class="text-xl font-bold">680 02 20 23</span>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center text-rose-500"><i class="fa-solid fa-location-dot"></i></div>
+                            <span class="text-lg font-medium">Douala, Secteur PK13, Entrée principale</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 bg-white rounded-[2.5rem] p-10 relative z-10">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-2">Votre Nom</label>
+[21/04/2026 07:08] Alice MBONDJI: <input type="text" required class="w-full bg-slate-50 border border-slate-100 rounded-xl px-5 py-4 focus:outline-none focus:border-rose-300 transition font-bold text-slate-800" placeholder="Nom complet">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-2">Objet de la demande</label>
+                            <select class="w-full bg-slate-50 border border-slate-100 rounded-xl px-5 py-4 focus:outline-none focus:border-rose-300 transition font-bold text-slate-800">
+                                <option>Pré-enrôlement CNI/Passeport</option>
+                                <option>Création NIU</option>
+                                <option>Travaux de Bureautique</option>
+                                <option>Achat de Fournitures</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-2">Message</label>
+                            <textarea rows="4" required class="w-full bg-slate-50 border border-slate-100 rounded-xl px-5 py-4 focus:outline-none focus:border-rose-300 transition font-bold text-slate-800" placeholder="Décrivez votre besoin..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-5 bg-rose-600 text-white rounded-xl font-black text-lg hover:bg-rose-700 transition shadow-xl shadow-rose-200">
+                            Envoyer la demande
+                        </button>
+                    </form>
+                    <div id="successMessage" class="hidden text-center py-10">
+                        <div class="w-20 h-20 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center text-4xl mx-auto mb-6"><i class="fa-solid fa-paper-plane"></i></div>
+                        <h4 class="text-2xl font-black text-slate-900">C'est envoyé !</h4>
+                        <p class="text-slate-500 font-medium mt-2 uppercase text-xs tracking-widest">Réponse sous 15 minutes.</p>
+                        <button onclick="window.location.reload()" class="mt-8 text-rose-600 font-bold underline">Envoyer un autre message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="flex flex-col items-center md:items-start">
+                    <span class="text-3xl roser-logo-text mb-2">ROSER</span>
+                    <span class="text-[9px] font-black tracking-[0.5em] text-slate-400 uppercase">Bureautique & Services</span>
+                </div>
+                <div class="flex gap-6 text-sm font-bold text-slate-500">
+                    <a href="#accueil" class="hover:text-rose-600">Accueil</a>
+                    <a href="#administratif" class="hover:text-rose-600">CNI & NIU</a>
+                    <a href="#services" class="hover:text-rose-600">Services</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-white border border-slate-200 rounded-lg flex items-center justify-center text-slate-600 hover:bg-rose-600 hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/237680022023" class="w-10 h-10 bg-white border border-slate-200 rounded-lg flex items-center justify-center text-slate-600 hover:bg-green-500 hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="text-center text-[10px] font-bold text-slate-400 uppercase tracking-[0.3em] border-t border-slate-200 pt-8">
+                &copy; 2024 Roser Bureautique PK13. Douala, Cameroun.
+[21/04/2026 07:08] Alice MBONDJI: </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu Mobile Overlay
+        const toggle = document.getElementById('mobile-toggle');
+        toggle.addEventListener('click', () => {
+            const overlay = document.createElement('div');
+            overlay.className = "fixed inset-0 bg-slate-900 z-[200] flex flex-col items-center justify-center text-white p-10";
+            overlay.innerHTML = `
+                <button class="absolute top-8 right-8 text-4xl" onclick="this.parentElement.remove()">&times;</button>
+                <div class="flex flex-col gap-10 text-3xl font-black tracking-tighter text-center">
+                    <a href="#accueil" onclick="this.parentElement.remove()">ACCUEIL</a>
+                    <a href="#administratif" onclick="this.parentElement.remove()">CNI & NIU</a>
+                    <a href="#fournitures" onclick="this.parentElement.remove()">BOUTIQUE</a>
+                    <a href="#contact" onclick="this.parentElement.remove()">CONTACT</a>
+                </div>
+                <div class="mt-20 text-xs font-bold text-slate-500 uppercase tracking-widest">680 02 20 23</div>
+            `;
+            document.body.appendChild(overlay);
+        });
+
+        // Form Logic
+        const form = document.getElementById('contactForm');
+        const success = document.getElementById('successMessage');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
